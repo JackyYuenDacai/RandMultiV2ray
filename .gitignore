@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.local.json
+generated*/
+client.json
+node-*.json
+route.json
